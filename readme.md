@@ -23,8 +23,8 @@ Windows 10/11 (or whatever you want) inside a Docker container.
 ## Images:
 
 <div align="center">
-  <img src="./images/windows10-desktop.png" alt="Windows 10 Desktop" width="45%" />
-  <img src="./images/windows11-about.png" alt="Windows 11 About Dialog" width="45%" />
+  <img src="https://upload.wikimedia.org/wikipedia/en/9/92/Windows_11_Desktop.png" alt="Windows 11 Desktop" width="45%" />
+  <img src="./images/windows11-about.png" alt="Windows 10 About Dialog" width="45%" />
 </div>
 
 ## Usage 🐳
