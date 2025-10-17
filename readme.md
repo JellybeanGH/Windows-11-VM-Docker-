@@ -392,7 +392,7 @@ kubectl apply -f https://raw.githubusercontent.com/dockur/windows/refs/heads/mas
   ### How do I install Games?
 
   To install any game you want, you just need to go to gamestorrents.app or DODI's Website, as well as FitGirl. (If you want "Free" games).
-
+I recommend to have a VPN if you're going to install any game, just for safety. (Its not my fault if something happens to your PC).
 ## Disclaimer ⚖️
 
 *The product names, logos, brands, and other trademarks referred to within this project are the property of their respective trademark holders. This project is not affiliated, sponsored, or endorsed by Microsoft Corporation.*
