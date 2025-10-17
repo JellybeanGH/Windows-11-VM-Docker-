@@ -1,6 +1,6 @@
 <h1 align="center">Windows<br />
 <div align="center">
-<a href="https://github.com/dockur/windows"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLBaL9HJmE1CTAvuyOEfA9jEYCnhwBolwpJg&s" title="Logo" style="max-width:100%;" width="128" /></a>
+<a href="https://github.com/dockur/windows"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Windows_10_Logo.svg/2560px-Windows_10_Logo.svg.png" title="Logo" style="max-width:100%;" width="128" /></a>
 </div>
 <div align="center">
 
