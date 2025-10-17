@@ -1,4 +1,4 @@
-<h1 align="center">Windows<br />
+<h1 align="center"><br />
 <div align="center">
 <a href="https://github.com/dockur/windows"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Windows_10_Logo.svg/2560px-Windows_10_Logo.svg.png" title="Logo" style="max-width:100%;" width="128" /></a>
 </div>
@@ -14,19 +14,19 @@
 
 Windows 10/11 (or whatever you want) inside a Docker container.
 
-## Features ✨
+## Features!
 
  - ISO downloader
  - KVM acceleration
  - Web-based viewer
 
-## Video 📺
+## Video:
 
 [![Youtube](https://img.youtube.com/vi/xhGYobuG508/0.jpg)](https://www.youtube.com/watch?v=xhGYobuG508)
 
 ## Usage 🐳
 
-##### Via Docker Compose:
+##### Via Docker:
 
 ```yaml
 services:
