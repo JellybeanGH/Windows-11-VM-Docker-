@@ -12,7 +12,7 @@
 
 </div></h1>
 
-Windows inside a Docker container.
+Windows 10/11 (or whatever you want) inside a Docker container.
 
 ## Features ✨
 
